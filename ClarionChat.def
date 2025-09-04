@@ -1,0 +1,8 @@
+LIBRARY ClarionChat
+
+EXPORTS
+    GetProviderModels
+    GetProviderModelsJson
+    SendChatMessageJson
+    SendChatMessage
+    FreeString

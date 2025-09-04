@@ -1,0 +1,54 @@
+# Build outputs
+build/
+*.dll
+*.exe
+*.obj
+*.lib
+*.pdb
+*.ilk
+*.exp
+
+# Database files (contains API keys!)
+*.sqlite
+*.sqlite3
+*.db
+*.db3
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# CMake build directories
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Local configuration
+*.local
+*.config.local
+.claude/
+
+# Backup files
+*.bak
+*.tmp
+*.swp
+*~
+
+# IDE specific
+.vscode/
+.idea/
+
+# OS specific
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Test outputs
+test_output/
+*.log
